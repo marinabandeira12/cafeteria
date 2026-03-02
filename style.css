@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #faf9fc;
+    color: #4a4453;
+}
+
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #fc0785;
+}
+
+
+
+.produtos {
+    display: flex;
+    gap: 20px;
+
+}
+
+.produtos div {
+    min-width: 200px;
+    background-color: #fdf7fb;
+    padding: 20px;
+    border-radius: 8px;
+}
